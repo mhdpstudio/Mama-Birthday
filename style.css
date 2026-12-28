@@ -75,3 +75,10 @@
 @media(max-width:850px){.cake-sticker{left:auto;right:-1%;}.heart-a{left:auto;right:20%;}.heart-b{left:auto;right:14%;}.heart-c{left:auto;right:34%;}.heart-d{right:3%;}}
 .cake-sticker{width:clamp(225px,15vw,290px);height:clamp(190px,12.7vw,245px);}
 @media(max-width:520px){.cake-sticker{width:205px;height:173px;}}
+.photo-sticker{position:absolute;z-index:5;top:55px;left:-27px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;max-width:174px;padding:11px 13px 9px;background:#fffaf0;border:1px solid #e8cba9;border-radius:4px 13px 6px 12px;box-shadow:0 8px 20px #55334025;transform:rotate(-7deg);font:700 12px/1.55 var(--serif);color:#764553;}
+.photo-sticker::before{content:"";position:absolute;top:-8px;left:43%;width:47px;height:14px;background:#e8bd9d9c;transform:rotate(3deg);}
+.photo-sticker .sticker-date{font-size:15px;color:#a64e68;}
+.photo-sticker b{position:absolute;left:8px;bottom:4px;font:700 12px var(--sans);color:#ca7182;}
+@media(max-width:520px){.photo-sticker{top:40px;left:-16px;max-width:150px;padding:8px 10px;font-size:10px}.photo-sticker .sticker-date{font-size:13px}}
+.photo-sticker{top:14px;left:-32px;}
+@media(max-width:520px){.photo-sticker{top:12px;left:-26px;}}
