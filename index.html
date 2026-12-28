@@ -91,6 +91,35 @@
       </div>
     </section>
 
+    <section class="video-memory section" aria-label="فيديو من ذكرياتنا">
+      <div class="video-copy">
+        <span class="mini-label">لحظة حلوة تفضل عايشة</span>
+        <h2>ذكرياتنا معاكي<br><em>بتفرّح قلبي</em></h2>
+        <p>لقطة صغيرة من يوم جميل… بس فرحتها كبيرة عشان إنتِ فيها يا ماما.</p>
+        <div class="video-caption-heart">كل ضحكة معاكي ذكرى بحب أرجعلها <span>♥</span></div>
+      </div>
+      <div class="video-card">
+        <div class="video-frame" id="videoFrame">
+          <video id="memoryVideo" src="assets/videos/ha.mp4" poster="assets/photos/mama-3.jpg" preload="metadata" playsinline aria-label="فيديو ذكرى جميلة لماما"></video>
+          <button class="video-center-play" id="videoCenterPlay" type="button" aria-label="تشغيل الفيديو"><span class="video-control-mark" aria-hidden="true"></span></button>
+          <div class="video-controls">
+          <div class="video-progress-row">
+            <button class="video-play-button control-play" id="videoPlayToggle" type="button" aria-label="تشغيل الفيديو"><span class="video-control-mark" aria-hidden="true"></span></button>
+            <time id="videoCurrentTime">0:00</time>
+            <input id="videoProgress" type="range" min="0" max="100" value="0" step="0.1" aria-label="موضع الفيديو">
+            <time id="videoDuration">--:--</time>
+          </div>
+          <div class="video-volume-row">
+            <span class="volume-icon" aria-hidden="true">♫</span>
+            <label class="volume-label" for="videoVolume">الصوت</label>
+            <input id="videoVolume" type="range" min="0" max="100" value="100" step="1" aria-label="مستوى صوت الفيديو">
+            <output id="videoVolumeValue" for="videoVolume">100%</output>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="wishes" id="wishes">
       <div class="wish-deco">✧　♥　✧</div><span class="mini-label">أمنياتنا ليكي النهارده وكل يوم</span>
       <h2>يا رب أيامك تبقى<br><em>حلوة زي قلبك</em></h2>
