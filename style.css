@@ -57,3 +57,21 @@
 .love-note p{font-size:11px;line-height:2;color:#887579;margin:0;}
 @media(max-width:850px){.mom-love{grid-template-columns:1fr;gap:28px;padding:85px 25px;}.mom-love-heading{text-align:center}.mom-love-heading p{margin-inline:auto}.love-note{min-height:205px;}}
 @media(max-width:520px){.love-notes{grid-template-columns:1fr;max-width:380px;width:100%;margin:auto;}.love-note{min-height:0;padding:21px;border-radius:17px;}.love-note p{font-size:12px}.cake-sticker{left:-3%;bottom:0;transform:scale(.75) rotate(-4deg);transform-origin:bottom left;}.arch-frame{border-radius:160px 160px 15px 15px;}}
+.cake-sticker{width:225px;height:190px;left:-3%;bottom:-9px;z-index:4;transform:rotate(-3deg);}
+.cake-sticker::after{content:none;}
+.cake-illustration{display:block;width:100%;height:100%;overflow:visible;}
+.floating-heart{position:absolute;z-index:3;pointer-events:none;color:#c87583;font-size:21px;text-shadow:0 4px 10px #86415326;animation:heart-drift 4.8s ease-in-out infinite;}
+.heart-a{left:6%;bottom:47%;animation-delay:-.8s;}
+.heart-b{left:23%;bottom:72%;font-size:19px;color:#d8a361;animation-delay:-2.1s;}
+.heart-c{left:36%;bottom:30%;font-size:15px;animation-delay:-3.2s;}
+.heart-d{right:8%;bottom:61%;font-size:18px;color:#d8a361;animation-delay:-1.4s;}
+.orbit-two{animation:heart-drift 3.8s ease-in-out infinite;}
+.photo-caption span,.brand-heart,.big-wish span,.final-sign span{display:inline-block;animation:heart-pulse 1.8s ease-in-out infinite;}
+@keyframes heart-drift{0%,100%{transform:translateY(0) rotate(-8deg) scale(1)}50%{transform:translateY(-15px) rotate(8deg) scale(1.13)}}
+@keyframes heart-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+@media(max-width:520px){.cake-sticker{width:190px;height:160px;left:-5%;bottom:-2px;transform:rotate(-3deg);}.heart-a{left:1%;}.heart-b{left:26%;}.heart-c{left:39%;}.heart-d{right:3%;}}
+@media(prefers-reduced-motion:reduce){.floating-heart,.orbit-two,.photo-caption span,.brand-heart,.big-wish span,.final-sign span{animation:none;}}
+@media(min-width:851px){.cake-sticker{left:auto;right:-2%;}.heart-a{left:auto;right:19%;}.heart-b{left:auto;right:13%;}.heart-c{left:auto;right:32%;}.heart-d{right:4%;}}
+@media(max-width:850px){.cake-sticker{left:auto;right:-1%;}.heart-a{left:auto;right:20%;}.heart-b{left:auto;right:14%;}.heart-c{left:auto;right:34%;}.heart-d{right:3%;}}
+.cake-sticker{width:clamp(225px,15vw,290px);height:clamp(190px,12.7vw,245px);}
+@media(max-width:520px){.cake-sticker{width:205px;height:173px;}}
